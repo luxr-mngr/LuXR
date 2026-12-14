@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/tour/:id", "destination": "/tour/:id/index.html" }
+  ]
+}
